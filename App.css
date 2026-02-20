@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  background: linear-gradient(to bottom, #021b2e, #003366);
+  color: white;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: transparent;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.navbar li {
+  cursor: pointer;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 50px;
+}
+.hero-text h4 {
+  font-size: 18px;
+  letter-spacing: 3px;
+  color: #00bfff;
+}
+
+.hero-text h1 {
+  font-size: 65px;
+  margin: 15px 0;
+  line-height: 1.2;
+}
+
+.hero-text h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.hero-text p {
+  font-size: 22px;
+  max-width: 500px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+.hero-text h1 {
+  font-size: 75px;
+}
+
+.hero-text span {
+  color: #00bfff;
+}
+
+.hero-text button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #00bfff;
+  border: none;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.hero-image img {
+  width: 400px;
+  border-radius: 20px;
+}
+
+/* ABOUT */
+.about-text {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.about-text h3 {
+  font-size: 22px;
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+
+.about-text h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.stats h3 {
+  font-size: 28px;
+}
+
+.stats p {
+  font-size: 16px;
+}
+
+.stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+/* SKILLS */
+.skills {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.skills h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+/* Row container for categories */
+.skill-category {
+  display: inline-block;
+  margin: 0 40px;
+  vertical-align: top;
+}
+
+.skill-category button {
+  font-size: 22px;
+  padding: 12px 30px;
+  border: none;
+  background-color: #022b4f;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.skill-category button:hover {
+  background-color: #8cb0b7;
+}
+
+.skill-list {
+  margin-top: 20px;
+}
+
+.skill-list p {
+  font-size: 22px;
+  margin: 8px 0;
+}
+
+
+
+/* PROJECTS */
+.projects {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.project-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.card {
+  background-color: #022b4f;
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+}
+
+/* SERVICES */
+.services {
+  padding: 80px 50px;
+  text-align: center;
+}
+.services h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+.service-box {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.service-box div {
+  background-color: #022b4f;
+  padding: 20px 40px;
+  border-radius: 15px;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #001f33;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apply animations */
+
+.hero-text {
+  animation: fadeInLeft 1s ease-in-out;
+}
+
+.hero-image {
+  animation: fadeInRight 1s ease-in-out;
+}
+
+.about {
+  animation: fadeUp 1.2s ease-in-out;
+}
+
+.card {
+  animation: fadeUp 1s ease-in-out;
+  transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-10px);
+}
