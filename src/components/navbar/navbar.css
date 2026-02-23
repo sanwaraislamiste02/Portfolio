@@ -1,0 +1,38 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 20px 5%;
+  background: rgba(2, 27, 46, 0.95); 
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 24px; 
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.navbar a:hover {
+  color: #00bfff;
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    display: none;
+  }
+}

@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.app {
+  color: white;
+  overflow-x: hidden;
+  background: transparent; 
+}
+section {
+  background: transparent !important;
+}
+section {
+  background: transparent !important;
+}
+
+section {
+  background: transparent !important;
+}
+
+/* Shared Padding and Headers for all sections */
+.education, .skills, .projects, .services, .about {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.education h2, .skills h2, .projects h2, .services h2, .about-text h3 {
+  font-size: clamp(28px, 5vw, 40px);
+  margin-bottom: 40px;
+}
+
+/* Global Mobile adjustments for sections */
+@media (max-width: 768px) {
+  .hero, .about, .education, .skills, .projects, .services {
+    padding: 60px 20px;
+  }
+}

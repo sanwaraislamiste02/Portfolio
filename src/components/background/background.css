@@ -1,0 +1,37 @@
+.bg-container {
+  background-color: #021b2e; /*base dark color */
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1; 
+}
+
+.glow-overlay {
+  width: 150%;
+  height: 150%;
+  position: absolute;
+  top: -25%;
+  left: -25%;
+
+  background: radial-gradient(
+    circle at center, 
+    rgba(0, 191, 255, 0.8) 0%, 
+    rgba(2, 27, 46, 0) 70%
+  );
+  animation: moveGlow 10s ease-in-out infinite;
+}
+
+/*animation to move the light*/
+@keyframes moveGlow {
+  0% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(10%, 15%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}

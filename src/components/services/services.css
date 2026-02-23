@@ -1,0 +1,36 @@
+.services {
+  padding: 80px 10%;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: clamp(28px, 5vw, 40px);
+  margin-bottom: 40px;
+}
+
+.service-box {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; 
+  gap: 30px;
+}
+
+.service-box div {
+  background-color: #022b4f;
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px; 
+  transition: transform 0.3s ease;
+  flex-grow: 1;
+  max-width: 350px;
+}
+
+@media (max-width: 768px) {
+  .services {
+    padding: 60px 20px;
+  }
+  .service-box div {
+    width: 100%;
+    max-width: 100%;
+  }
+}
